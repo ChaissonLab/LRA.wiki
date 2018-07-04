@@ -1,0 +1,1 @@
+![](https://www.leftovercurrency.com/wp-content/uploads/2017/12/1000-italian-lire-bimetallic-coin-obverse-1.jpg)
